@@ -23,10 +23,12 @@ int main() {
 
     prom = (promedio1 + promedio2) / 2;
 
-    if (prom >= 14) {
-        printf("es estudiante aprobo con: %.2f\n", prom);
+    if (prom <= 11) {
+        printf("el estudiante reprueba con: %.2f\n", prom);
+    } else if (prom < 14) {
+        printf("el estudiante va a supletorio con: %.2f\n", prom);
     } else {
-        printf("es estudiante reprobo con: %.2f\n", prom);
+        printf("el estudiante aprueba con: %.2f\n", prom);
     }
 
     return 0;
