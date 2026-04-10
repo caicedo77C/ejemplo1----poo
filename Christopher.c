@@ -30,7 +30,7 @@ int main() {
     } else {
         printf("el estudiante aprueba con: %.2f\n", prom);
     }
-    printf("fin del ejercicio");
+
 
     return 0;
 }
